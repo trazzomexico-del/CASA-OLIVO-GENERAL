@@ -1,0 +1,151 @@
+#: locale=es
+
+## Acción
+
+### URL
+PopupWebFrameBehaviour_94BE0270_E5A5_2894_41EB_CF1803B703FC.url = https://velasur.mx/
+WebFrame_22F9EEFF_0C1A_2293_4165_411D4444EFEA.url = https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d3349.9296855517473!2d-100.40686491534332!3d20.510647693099514!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1ses!2smx!4v1777326186383!5m2!1ses!2smx
+WebFrame_22F9EEFF_0C1A_2293_4165_411D4444EFEA_mobile.url = https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d3349.9296855517473!2d-100.40686491534332!3d20.510647693099514!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1ses!2smx!4v1777326186383!5m2!1ses!2smx
+
+## Hotspot
+
+### Tooltip
+HotspotPanoramaOverlayArea_99693817_DADD_67B5_41E5_9453AEBBBD28.toolTip = Estufa Marca Mabe 5 quemadores
+HotspotPanoramaOverlayArea_E11813F1_DABB_294B_41CF_894C72D74EA7.toolTip = Más de 80 m2 de área verde
+
+## Media
+
+### Audio
+audiores_3FF7B715_0B4E_9F2A_419F_0D253B901125.mp3Url = media/audio_3B087182_0B4A_9329_4198_5B1857768A17_es.mp3
+
+### Floorplan
+
+### Imágen
+imlevel_18949155_0932_FDE8_4187_82BFD9334FC1.url = media/map_6976EF0A_E6AD_1877_41C8_A50DEE5AF592_es_0.webp
+imlevel_189B7155_0932_FDE8_419F_1B9FE19023E6.url = media/map_6976EF0A_E6AD_1877_41C8_A50DEE5AF592_es_1.webp
+imlevel_189B5155_0932_FDE8_418F_81B9840F96B1.url = media/map_6976EF0A_E6AD_1877_41C8_A50DEE5AF592_es_2.webp
+imlevel_189BF168_0932_FDB8_4199_F9BF758B6E31.url = media/map_6EA289CE_E6AD_1B8F_41DB_032CB4402EAD_es_0.webp
+imlevel_189BE168_0932_FDB8_419F_30B9943370E6.url = media/map_6EA289CE_E6AD_1B8F_41DB_032CB4402EAD_es_1.webp
+imlevel_189BC168_0932_FDB8_4189_95803746DB6C.url = media/map_6EA289CE_E6AD_1B8F_41DB_032CB4402EAD_es_2.webp
+imlevel_18954104_0932_FD68_4155_001775F05308.url = media/map_8907C7B8_E565_7794_41DE_EFE3BAE33CE9_es_0.webp
+imlevel_18953105_0932_FD68_41A0_505B4A3C572D.url = media/map_8907C7B8_E565_7794_41DE_EFE3BAE33CE9_es_1.webp
+imlevel_18951105_0932_FD68_418D_CD43E506945A.url = media/map_8907C7B8_E565_7794_41DE_EFE3BAE33CE9_es_2.webp
+imlevel_1895F105_0932_FD68_41A0_59C765FAE020.url = media/map_8907C7B8_E565_7794_41DE_EFE3BAE33CE9_es_3.webp
+
+### Subtítulo
+panorama_C0DC626E_DADF_6B59_41DA_CC555A7D3CFD.subtitle = BALCÓN
+panorama_C0A36A41_DADD_1B48_41E6_59AF67D2A3CF.subtitle = FACHADA
+panorama_C0A35B4D_DADD_795B_41E2_4C9365F67932.subtitle = PASILLO ACCESO 2
+
+### Subtítulos de Audio
+
+### Subtítulos de Video
+
+### Título
+panorama_C0DC626E_DADF_6B59_41DA_CC555A7D3CFD.label = BALCÓN
+panorama_C0A32C75_DADD_1F48_41E6_F38B5715F25F.label = BAÑO
+panorama_C0DC47FB_DADE_E93F_41D8_6D82DA755F57.label = BAÑO CUARTO DE SERVICIO
+panorama_C0DC117C_DADF_2939_41E6_43EE77D5F986.label = BAÑO REC 1
+panorama_C0DC019F_DADF_69F7_41DA_9316C2F5D009.label = BAÑO REC 2
+panorama_C0DCDA39_DADF_1B3B_41E4_977A1C8CC329.label = BAÑO REC PRINCIPAL
+panorama_C0DCDE50_DADD_1B48_41AF_45DBCF12984C.label = COCINA
+panorama_C0DC960B_DADD_2AD8_41D2_7446AC6F2C71.label = COMEDOR
+panorama_C0DC6711_DADE_EACB_41E8_EC25820F54EF.label = CUARTO DE LAVADO
+panorama_C0DC8F67_DADE_F957_41E8_B9E3DE81A7B3.label = CUARTO DE SERVICIO OLIVO
+video_C6C05BD6_E4FC_65BF_41E5_BEE3644F8FDD.label = Diseño sin título
+panorama_C0DC603C_DADE_E739_41E0_134D24ADFAB5.label = ESCALERAS
+panorama_C0DCA3D0_DADD_6949_41E4_1CFB31103C70.label = ESTUDIO
+panorama_C0A36A41_DADD_1B48_41E6_59AF67D2A3CF.label = FACHADA
+album_81D73840_DAE7_F8F4_41B6_B945865D36A7_0.label = IMG_6555
+album_9701F716_E5A5_289C_41BE_A77CACD74477_0.label = IMG_6555
+album_9701F716_E5A5_289C_41BE_A77CACD74477_1.label = IMG_6563
+album_81D73840_DAE7_F8F4_41B6_B945865D36A7_1.label = IMG_6563
+album_81D73840_DAE7_F8F4_41B6_B945865D36A7_2.label = IMG_6574
+album_9701F716_E5A5_289C_41BE_A77CACD74477_2.label = IMG_6574
+album_9701F716_E5A5_289C_41BE_A77CACD74477_3.label = IMG_6580
+album_81D73840_DAE7_F8F4_41B6_B945865D36A7_3.label = IMG_6580
+album_81D73840_DAE7_F8F4_41B6_B945865D36A7_4.label = IMG_6582
+album_9701F716_E5A5_289C_41BE_A77CACD74477_4.label = IMG_6582
+album_81D73840_DAE7_F8F4_41B6_B945865D36A7_5.label = IMG_6590
+album_9701F716_E5A5_289C_41BE_A77CACD74477_5.label = IMG_6590
+album_9701F716_E5A5_289C_41BE_A77CACD74477_6.label = IMG_9673
+album_9701F716_E5A5_289C_41BE_A77CACD74477_7.label = IMG_9689
+album_9701F716_E5A5_289C_41BE_A77CACD74477_8.label = IMG_9691
+album_9701F716_E5A5_289C_41BE_A77CACD74477_9.label = IMG_9703
+album_9701F716_E5A5_289C_41BE_A77CACD74477_10.label = IMG_9709
+album_9701F716_E5A5_289C_41BE_A77CACD74477_11.label = IMG_9722
+panorama_C0DCCD5C_DADD_3979_4197_1F2A609BD186.label = JARDIN
+map_6EA289CE_E6AD_1B8F_41DB_032CB4402EAD.label = PA
+panorama_C0A35B4D_DADD_795B_41E2_4C9365F67932.label = PASILLO ACCESO
+map_6976EF0A_E6AD_1877_41C8_A50DEE5AF592.label = PB
+map_8907C7B8_E565_7794_41DE_EFE3BAE33CE9.label = Plantas arquitectónicas
+panorama_C0DDD07B_DADF_2738_41A1_4A4583042B03.label = REC 1
+panorama_C0DC1959_DADF_197B_41E6_538FFE801365.label = REC 2
+panorama_C0DC3A54_DADF_7B48_41E2_6BF75E4686F4.label = REC PRINCIPAL
+panorama_C0DCCA47_DADF_3B48_41E9_F71F47CA2619.label = REGADERA REC PRINCIPAL
+panorama_C0DCE525_DADD_2ECB_41B1_961EA7B0E4CB.label = SALA
+panorama_C0DDE855_DADF_274B_41D3_B626C44698E4.label = VESTIBULO 1ER NIVEL OLIVO
+panorama_C0DC091F_DADF_26F8_41D7_6A9AD571FA2D.label = VESTIDOR REC 1
+panorama_C0DC31F5_DADF_294B_41B2_1DAB9EC5089E.label = WC  REC PRINCIPAL
+video_BFED781B_DAE5_1894_41DC_93FDCC74A5E2.label = WhatsApp Video 2026-04-25 at 1.36.55 PM
+album_81D73840_DAE7_F8F4_41B6_B945865D36A7.label = Álbum de Fotos IMG_6555
+album_9701F716_E5A5_289C_41BE_A77CACD74477.label = Álbum de Fotos IMG_6555
+
+### Video
+videolevel_84A8B8D8_DAE5_1994_41DD_90F853BE708C.url = media/video_BFED781B_DAE5_1894_41DC_93FDCC74A5E2_es.mp4
+videolevel_84A8B8D8_DAE5_1994_41DD_90F853BE708C.posterURL = media/video_BFED781B_DAE5_1894_41DC_93FDCC74A5E2_poster_es.jpg
+videolevel_C5DC3486_E4F4_239E_41E9_3FBB1B4F33D5.url = media/video_C6C05BD6_E4FC_65BF_41E5_BEE3644F8FDD_es.mp4
+videolevel_C5DC3486_E4F4_239E_41E9_3FBB1B4F33D5.posterURL = media/video_C6C05BD6_E4FC_65BF_41E5_BEE3644F8FDD_poster_es.jpg
+
+## Skin
+
+### Botón
+Button_1B9A3D00_16C4_0505_41B2_6830155B7D52.label = CONTACTO
+Button_1B9A3D00_16C4_0505_41B2_6830155B7D52_mobile.label = CONTACTO
+Button_1B998D00_16C4_0505_41AD_67CAA4AAEFE0.label = FICHA TÉCNICA
+Button_1B9A5D00_16C4_0505_41B0_D18F25F377C4_mobile.label = FOTOGRAFIAS
+Button_9D6FFBE4_E5A7_7FB3_41DF_1E8CF6657C30.label = FOTOGRAFIAS
+Button_23F057B8_0C0A_629D_41A2_CD6BDCDB0145.label = Más información
+Button_1B9A4D00_16C4_0505_4193_E0EA69B0CBB0.label = PLANTAS
+Button_1B9A4D00_16C4_0505_4193_E0EA69B0CBB0_mobile.label = PLANTAS
+Button_1B999D00_16C4_0505_41AB_D0C2E7857448.label = TOUR 360°
+Button_1B999D00_16C4_0505_41AB_D0C2E7857448_mobile.label = TOUR 360°
+Button_1B9A6D00_16C4_0505_4197_F2108627CC98_mobile.label = UBICACIÓN
+Button_1B9A6D00_16C4_0505_4197_F2108627CC98.label = UBICACIÓN
+Button_221B5648_0C06_E5FD_4198_40C786948FF0.label = lorem ipsum
+Button_221B5648_0C06_E5FD_4198_40C786948FF0_mobile.label = lorem ipsum
+
+### Etiqueta
+Label_0DD14F09_1744_0507_41AA_D8475423214A_mobile.text = CASA OLIVO
+Label_0DD14F09_1744_0507_41AA_D8475423214A.text = CASA OLIVO
+Label_0DD1AF09_1744_0507_41B4_9F5A60B503B2.text = FRACCIONAMIENTO VELASUR, CORREGIDORA
+Label_0DD1AF09_1744_0507_41B4_9F5A60B503B2_mobile.text = FRACCIONAMIENTO VELASUR, CORREGIDORA 
+
+### Imágen
+Image_06C5BBA5_1140_A63F_41A7_E6D01D4CC397.url = skin/Image_06C5BBA5_1140_A63F_41A7_E6D01D4CC397_es.jpg
+Image_06C5BBA5_1140_A63F_41A7_E6D01D4CC397_mobile.url = skin/Image_06C5BBA5_1140_A63F_41A7_E6D01D4CC397_mobile_es.jpg
+Image_1B99DD00_16C4_0505_41B3_51F09727447A.url = skin/Image_1B99DD00_16C4_0505_41B3_51F09727447A_es.png
+Image_1B99DD00_16C4_0505_41B3_51F09727447A_mobile.url = skin/Image_1B99DD00_16C4_0505_41B3_51F09727447A_mobile_es.png
+
+### Texto Multilínea
+HTMLText_573714E2_0AD9_B2E9_416C_62175C6389C6.html = <div style="text-align:left; color:#000; "><p STYLE="margin:0; line-height:2.19vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.77vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.529999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.53vmin;">Más que gestionar transacciones, el objetivo fundamental es definir el estándar de excelencia en la búsqueda del espacio ideal. Como especialistas en inversiones, destacamos por la capacidad de fusionar un análisis riguroso de mercado con una intuición humana excepcional, transformando la adquisición de una propiedad en un paso estratégico hacia el bienestar y la seguridad.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.53vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.77vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.529999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.53vmin;">"Nuestra misión es elevar la experiencia inmobiliaria al nivel de una consultoría personal. No buscamos simplemente cerrar tratos; buscamos consolidar el patrimonio donde nuestros clientes proyectan su futuro."</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.53vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.77vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.529999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.53vmin;">Esta visión es sinónimo de sofisticación, ética y estrategia. Si busca el respaldo de un profesional que comprenda el valor del tiempo y la importancia de una inversión inteligente, encontrará aquí la guía indicada para asegurar su lugar en los mejores desarrollos.</SPAN></SPAN></DIV></div>
+HTMLText_0B4B0DC1_11C0_6277_41A4_201A5BB3F7AE.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:2.5099999999999985vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:2.51vmin;font-family:'Bebas Neue Bold';">aSESORIA INMOBILIARIA</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:2.19vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#999999;font-size:2.19vmin;font-family:'Bebas Neue Bold';">tel: 44 28 80 16 75</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:2.19vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#999999;font-size:2.19vmin;font-family:'Bebas Neue Bold';">https://velasur.mx/</SPAN></SPAN></DIV></div>
+HTMLText_23F067B8_0C0A_629D_41A9_1A1C797BB055.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:7.759999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:7.76vmin;font-family:'Bebas Neue Bold';">___</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:6.67vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:6.67vmin;font-family:'Bebas Neue Bold';">FiCHA TÉCNICA CASA OLIVO</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.42vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.77vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.529999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.53vmin;">Ubicación Premium: Situada en Velasur, la zona de mayor plusvalía en Corregidora.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.53vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.77vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.529999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.53vmin;">Espacios de Convivencia: Más de 80 m² de jardín privado, un oasis personal para tu familia.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.53vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.77vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.529999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.53vmin;">Privacidad y Seguridad: Condominio exclusivo con vigilancia 24/7.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.53vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.77vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.529999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.53vmin;">Amenidades Club: Disfruta de tardes inolvidables en la alberca y terraza del condominio.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:2.3vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.77vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.529999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.53vmin;">PLANTA BAJA: Amplitud y Sofisticación</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.529999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.53vmin;">Cochera: Espacio para 3 autos.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.53vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.77vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.529999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.53vmin;">Bienvenida: Amplio recibidor que destaca por su elegancia.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.53vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.77vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.529999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.53vmin;">Área Social: Impresionante sala y comedor con ventanales de piso a techo que integran el interior con los más de 80 m² de jardín.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.53vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.77vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.529999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.53vmin;">Cocina de Autor: Amplia cocina abierta, totalmente equipada, diseñada para los amantes de la gastronomía.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.53vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.77vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.529999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.53vmin;">Home Office / Flex: Estudio ideal para trabajo remoto o biblioteca.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.53vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.77vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.529999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.53vmin;">Servicios Completos: Cuarto de servicio con baño propio, cuarto de lavado techado, medio baño para visitas y pasillo lateral de servicio para mayor privacidad.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.53vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.77vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.529999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.53vmin;">PLANTA ALTA: Intimidad y Máximo Lujo</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.529999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.53vmin;">Master Suite: Un santuario de descanso con terraza privada, amplio vestidor y un baño diseñado para la vida moderna: servicios independientes y doble lavamanos para uso simultáneo sin perder privacidad.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.53vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.77vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.529999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.53vmin;">Recámara Jr. 1: Con vestidor de diseño y baño propio.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.53vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.77vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.529999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.53vmin;">Recámara Jr. 2: Con baño propio y excelentes acabados.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.53vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.77vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.529999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.53vmin;">Vestíbulo: Espacio de transición que aporta fluidez a las áreas privadas.</SPAN></SPAN></DIV></div>
+HTMLText_221B6648_0C06_E5FD_41A0_77851DC2C548.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:7.759999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:7.76vmin;font-family:'Bebas Neue Bold';">___</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:6.67vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:6.67vmin;font-family:'Bebas Neue Bold';">UBICACIÓN</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.86vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.77vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:3.39vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:3.39vmin;font-family:'Bebas Neue Bold';">Blvd. Metropolitano Corregidora - Huimilpan S/N-Km 3.5, 76922 Corregidora, Qro.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.42vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.77vmin;font-family:Arial, Helvetica, sans-serif;"/></p><p STYLE="margin:0; line-height:1.42vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.77vmin;font-family:Arial, Helvetica, sans-serif;"/></p></div>
+HTMLText_2F8A4686_0D4F_6B71_4183_10C1696E2923_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:4.260000000000001vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:4.26vh;font-family:'Bebas Neue Bold';">PLANTAS:</SPAN></SPAN></DIV></div>
+HTMLText_2F8A4686_0D4F_6B71_4183_10C1696E2923.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:5.1399999999999935vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:5.14vh;font-family:'Bebas Neue Bold';">___</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:5.1399999999999935vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:5.14vh;font-family:'Bebas Neue Bold';">Plantas Arquitectónicas:</SPAN></SPAN></DIV></div>
+HTMLText_3918BF37_0C06_E393_41A1_17CF0ADBAB12.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:5.1399999999999935vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:5.14vh;font-family:'Bebas Neue Bold';">___</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:5.1399999999999935vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:5.14vh;font-family:'Bebas Neue Bold';">tour 360°:</SPAN></SPAN></DIV></div>
+HTMLText_221B6648_0C06_E5FD_41A0_77851DC2C548_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:10.050000000000002vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:10.05vmin;font-family:'Bebas Neue Bold';">UBICACIÓN</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:6.3888888888888875vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:6.39vmin;font-family:'Bebas Neue Bold';">Blvd. Metropolitano Corregidora - Huimilpan S/N-Km 3.5, 76922 Corregidora, Qro</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:6.39vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:1.96vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:6.3888888888888875vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:6.39vmin;font-family:'Bebas Neue Bold';">FRACC VELASUR</SPAN></SPAN></DIV></div>
+HTMLText_3918BF37_0C06_E393_41A1_17CF0ADBAB12_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:7.980000000000002vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:7.98vmin;font-family:'Bebas Neue Bold';">TOUR 360°:</SPAN></SPAN></DIV></div>
+HTMLText_EA4506F7_FDA0_5CF1_41C2_BF883C7259BF.html = <div style="text-align:left; color:#000; "><p STYLE="margin:0; line-height:5.57vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:1.96vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:3.8887499999999977vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.89vmin;">Más que gestionar transacciones, el objetivo fundamental es definir el estándar de excelencia en la búsqueda del espacio ideal. Como especialistas en inversiones, destacamos por la capacidad de fusionar un análisis riguroso de mercado con una intuición humana excepcional, transformando la adquisición de una propiedad en un paso estratégico hacia el bienestar y la seguridad.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:3.89vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:1.96vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:3.8887499999999977vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.89vmin;">"Nuestra misión es elevar la experiencia inmobiliaria al nivel de una consultoría personal. No buscamos simplemente cerrar tratos; buscamos consolidar el patrimonio donde nuestros clientes proyectan su futuro."</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:3.89vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:1.96vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:3.8887499999999977vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.89vmin;">Esta visión es sinónimo de sofisticación, ética y estrategia. Si busca el respaldo de un profesional que comprenda el valor del tiempo y la importancia de una inversión inteligente, encontrará aquí la guía indicada para asegurar su lugar en los mejores desarrollos.</SPAN></SPAN></DIV></div>
+HTMLText_0B4B0DC1_11C0_6277_41A4_201A5BB3F7AE_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:6.379583333333329vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:6.38vmin;font-family:'Bebas Neue Bold';">aSESORIA INMOBILIARIA</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:5.566249999999998vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#999999;font-size:5.57vmin;font-family:'Bebas Neue Bold';">tel: 44 28 80 16 75</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:5.566249999999998vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#999999;font-size:5.57vmin;font-family:'Bebas Neue Bold';">https://velasur.mx/</SPAN></SPAN></DIV></div>
+
+### Tooltip
+Button_1B998D00_16C4_0505_41AD_67CAA4AAEFE0.toolTip = dgvffdv
+
+## Tour
+
+### Descripción
+
+### Título
+tour.name = CASA OLIVO
